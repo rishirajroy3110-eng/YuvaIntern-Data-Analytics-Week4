@@ -2,7 +2,7 @@
 
 **Program:** Data Analytics Winter Internship (Yuva Intern)  
 **Intern:** Rishiraj Roy  
-**Tools Used:** Microsoft Excel / Google Sheets / Microsoft Word  
+**Tools Used:** Microsoft Excel / Microsoft Word  
 
 ---
 
